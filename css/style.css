@@ -47,3 +47,26 @@
 .category-tile.sulawesi {
   background-image: url("pages/images/sulawesi.jpg");
 }
+.category-tile.sumatera {
+  background-image:
+    linear-gradient(180deg, rgba(20, 15, 11, 0.25), rgba(20, 15, 11, 0.85)),
+    url("../pages/images/sumatera.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.category-tile.jawa {
+  background-image:
+    linear-gradient(180deg, rgba(20, 15, 11, 0.25), rgba(20, 15, 11, 0.85)),
+    url("../pages/images/jawa.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.category-tile.sulawesi {
+  background-image:
+    linear-gradient(180deg, rgba(20, 15, 11, 0.25), rgba(20, 15, 11, 0.85)),
+    url("../pages/images/sulawesi.jpg");
+  background-size: cover;
+  background-position: center;
+}
