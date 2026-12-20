@@ -36,3 +36,14 @@
   position: relative;
   z-index: 1;
 }
+.category-tile.sumatera {
+  background-image: url("pages/images/sumatera.jpg");
+}
+
+.category-tile.jawa {
+  background-image: url("pages/images/jawa.jpg");
+}
+
+.category-tile.sulawesi {
+  background-image: url("pages/images/sulawesi.jpg");
+}
